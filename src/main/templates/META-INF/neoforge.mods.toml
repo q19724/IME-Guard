@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+description='''
+Context-aware input method control for Minecraft on Windows.
+Keeps Microsoft Pinyin out of game input while playing, restores it for text entry, and draws composition and candidates inside Minecraft so they remain readable in fullscreen.
+
+Windows 平台上 Minecraft 的上下文感知输入法控制：非文字输入时暂挂微软拼音，进入文字输入时恢复，并把组字与候选绘制在游戏内，全屏下仍清晰可读。
+
+Everyone is welcome to port this mod to other Minecraft versions and other mod loaders.
+欢迎任何人将此模组迁移到其他 Minecraft 版本和其他加载器。
+'''
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[${neo_version},)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="CLIENT"
